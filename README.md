@@ -14,18 +14,10 @@ utility-meter array, compared with a reproducible benchmark:
 
 The naive array is also the correctness oracle for the tests and benchmark.
 
-## Screenshots
+## Benchmark charts
 
-**Presentation deck** — problem, lazy-tag design, measured results, recommendation:
-
-![Four-slide presentation preview](screenshots/slides-preview.png)
-
-**Analytical report** — setup, workloads, and the measured numbers:
-
-![First page of the analytical report](screenshots/report-preview.png)
-
-**Benchmark charts** — log-log medians with min–max error bars; `X` marks the
-adversarial `[1, n-2]` workload at n = 100,000:
+Log-log medians with min–max error bars; `X` marks the adversarial `[1, n-2]`
+workload at n = 100,000:
 
 | Update time | Query time |
 | --- | --- |
@@ -120,7 +112,6 @@ enforced in code and checked by `SegmentTree.validate()`:
 ├── results.csv                 # Generated measurements
 ├── system_info.txt             # Machine and Python version
 ├── *_vs_n.png                  # Generated graphs
-├── screenshots/                # README previews of the deck and report
 └── deliverables/
     ├── ALGORITHM_DESIGN.docx
     ├── ANALYTICAL_REPORT.docx
