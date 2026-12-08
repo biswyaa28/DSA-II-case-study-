@@ -7,6 +7,10 @@ __pycache__/
 # Benchmark scratch output
 .quick-results/
 
+# Generated submission package and screenshot previews
+CaseStudy131_Submission.zip
+screenshots/
+
 # OS and editor files
 .DS_Store
 Thumbs.db
