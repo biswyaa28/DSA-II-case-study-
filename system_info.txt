@@ -1,0 +1,5 @@
+Platform: Darwin 27.0.0 (arm64)
+CPU: Apple M4
+Logical cores: 10
+RAM: 16.00 GiB
+Python: CPython 3.15.2 (/Users/biswyaa/Projects/DSA II case study/.venv/bin/python)
