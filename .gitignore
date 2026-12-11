@@ -11,6 +11,9 @@ __pycache__/
 CaseStudy131_Submission.zip
 screenshots/
 
+# Private viva notes; keep out of the public repo
+deliverables/VIVA_PREP.md
+
 # OS and editor files
 .DS_Store
 Thumbs.db

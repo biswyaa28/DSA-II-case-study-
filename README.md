@@ -116,7 +116,6 @@ enforced in code and checked by `SegmentTree.validate()`:
     ├── ALGORITHM_DESIGN.docx
     ├── ANALYTICAL_REPORT.docx
     ├── PRESENTATION.pptx
-    ├── VIVA_PREP.md
     └── data/                   # Copies of results.csv, system_info, graphs
 ```
 
@@ -127,8 +126,6 @@ enforced in code and checked by `SegmentTree.validate()`:
 - **`deliverables/ANALYTICAL_REPORT.docx`** — setup, results, graphs,
   discussion, limitations, follow-up.
 - **`deliverables/PRESENTATION.pptx`** — four-slide summary.
-- **`deliverables/VIVA_PREP.md`** — spoken explanation, 22 viva questions,
-  gotchas, function walkthrough, cheat sheet.
 
 ## Reproducibility
 

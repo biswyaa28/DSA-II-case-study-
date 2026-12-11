@@ -11,9 +11,6 @@ This folder contains the written deliverables for Case Study 131.
   conclusion, limitation, and follow-up.
 - `PRESENTATION.pptx` — exactly four slides: problem/approach, design/correctness,
   results with one graph, and recommendation/limitations/follow-up with paths.
-- `VIVA_PREP.md` — spoken two-minute explanation, 22 likely viva questions,
-  5 gotcha questions, a function-by-function walkthrough with a hand-worked
-  example, and a one-page cheat sheet.
 - `data/results.csv` — the complete measured data (median, min, max).
 - `data/system_info.txt` — hardware/software information printed by the benchmark.
 - `data/update_runtime_vs_n.png`, `data/query_runtime_vs_n.png`,
